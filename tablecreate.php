@@ -1,7 +1,8 @@
 <?php
 global $connection;
 include 'dbconfig.php';
-    $sql = "CREATE TABLE IF NOT EXISTS user (
+
+    $sql = "CREATE TABLE IF NOT EXISTS users (
     id INT AUTO_INCREMENT PRIMARY KEY,
     firstname VARCHAR(100) NOT NULL,
     lastname VARCHAR(100) NOT NULL,

@@ -8,11 +8,11 @@ $dbname = "testmb";
 
  $connection = new mysqli($host, $user, $password, $dbname, $port);
 
-if($connection) {
-    echo "connection! <br>";
-} else {
-    echo "Connection Error".$connection->error;
-}
+//if($connection) {
+//    echo "connection! <br>";
+//} else {
+//    echo "Connection Error".$connection->error;
+//}
 
 
 ?>
